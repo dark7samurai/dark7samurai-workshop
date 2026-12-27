@@ -4,20 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>dark7samurai : workshop</title>
-<meta name="description" content="Samurai Bot Workshop: Telegram, MAX и VK боты для бизнеса на заказ с поддержкой. Запись клиентов, рассылки, заявки, ИИ-поддержка.">
+<meta name="description" content="Samurai Bot Workshop: Telegram, MAX и VK боты для бизнеса на заказ с поддержкой. Тарифы Bronze, Silver, Gold, Platinum, Diamond.">
 <link rel="icon" type="image/png" href="icons8-настройки-sci-fi-96.png">
 <style>
   :root { --bg:#0d1117; --card:#161b22; --accent:#58a6ff; --text:#e6edf3; --muted:#8b949e; }
   * { margin:0; padding:0; box-sizing:border-box; }
   body { background:var(--bg); color:var(--text); font-family:-apple-system,'Segoe UI',Roboto,sans-serif; min-height:100vh; padding:24px; }
-  main { max-width:860px; width:100%; margin:0 auto; text-align:center; }
+  main { max-width:900px; width:100%; margin:0 auto; text-align:center; }
   h1 { font-size:clamp(1.8rem,5vw,2.8rem); margin:24px 0 8px; letter-spacing:.5px; }
   .sub { color:var(--muted); margin-bottom:36px; font-size:1.05rem; }
   .grid { display:flex; gap:16px; flex-wrap:wrap; justify-content:center; }
   .card { background:var(--card); border:1px solid #30363d; border-radius:14px; padding:24px; width:260px; transition:border-color .2s; }
   .card:hover { border-color:var(--accent); }
   .card h2 { font-size:1.2rem; margin-bottom:8px; }
-  .card .price { color:var(--accent); font-weight:600; margin-bottom:10px; }
+  .card .price { color:var(--accent); font-weight:600; margin-bottom:4px; }
+  .card .strike { display:block; color:var(--muted); text-decoration:line-through; font-size:.8rem; margin-bottom:12px; }
   .card p { color:var(--muted); margin-bottom:18px; font-size:.92rem; line-height:1.5; }
   .card a { display:inline-block; background:var(--accent); color:#0d1117; font-weight:600; text-decoration:none; padding:10px 22px; border-radius:8px; }
   .card a:hover { opacity:.9; }
@@ -35,21 +36,44 @@
   <p class="sub">Боты для бизнеса на заказ — Telegram, MAX и VK</p>
   <div class="grid">
     <div class="card">
-      <h2>Managed</h2>
+      <h2>Bronze</h2>
       <div class="price">от 1 500 ₽/мес</div>
-      <p>Наш хостинг, наш бот, наша поддержка. Ноль настройки с твоей стороны.</p>
+      <span class="strike">2 500 ₽ без скидки</span>
+      <p>Один бот: Telegram, MAX или VK на выбор.</p>
       <a href="https://t.me/SamuraiAI_Arts">Обсудить бота</a>
     </div>
     <div class="card">
-      <h2>Комплект</h2>
-      <div class="price">3 500 ₽/мес</div>
-      <p>Telegram full + MAX в подарок + VK за 50 % — присутствие на трёх площадках сразу.</p>
+      <h2>Silver</h2>
+      <div class="price">от 2 500 ₽/мес</div>
+      <span class="strike">3 500 ₽ без скидки</span>
+      <p>Telegram полный + MAX или VK.</p>
       <a href="https://t.me/SamuraiAI_Arts">Обсудить бота</a>
     </div>
     <div class="card">
-      <h2>Self-hosted</h2>
-      <div class="price">от 15 000 ₽</div>
-      <p>Разово, плюс поддержка 300 ₽/мес. Хостишь сам — код остаётся твой.</p>
+      <h2>Gold</h2>
+      <div class="price">от 3 500 ₽/мес</div>
+      <span class="strike">4 500 ₽ без скидки</span>
+      <p>Telegram + MAX + VK — все три площадки сразу.</p>
+      <a href="https://t.me/SamuraiAI_Arts">Обсудить бота</a>
+    </div>
+    <div class="card">
+      <h2>Platinum</h2>
+      <div class="price">от 4 500 ₽/мес</div>
+      <span class="strike">5 500 ₽ без скидки</span>
+      <p>Telegram + MAX + VK + сайт-визитка под твой бренд.</p>
+      <a href="https://t.me/SamuraiAI_Arts">Обсудить бота</a>
+    </div>
+    <div class="card">
+      <h2>Diamond</h2>
+      <div class="price">15 000 ₽ разово</div>
+      <span class="strike">25 000 ₽ без скидки</span>
+      <p>Разовая разработка бота под ключ.</p>
+      <a href="https://t.me/SamuraiAI_Arts">Обсудить бота</a>
+    </div>
+    <div class="card">
+      <h2>Премиум-поддержка</h2>
+      <div class="price">от 500 ₽/мес</div>
+      <p>Поддержка для действующих клиентов.</p>
       <a href="https://t.me/SamuraiAI_Arts">Обсудить бота</a>
     </div>
   </div>
